@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Surat dari dika brengsek 🚀</title>
+    <style>
+        /* Desain Latar Belakang & Font */
+        body {
+            font-family: 'Comic Sans MS', 'Chalkboard SE', sans-serif;
+            background: linear-gradient(135deg, #ffeaa7, #fab1a0);
+            min-height: 100vh;
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            color: #2d3436;
+            text-align: center;
+            padding: 20px;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            color: #d63031;
+            text-shadow: 2px 2px #ffffff;
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            font-size: 1.2rem;
+            margin-bottom: 30px;
+            font-weight: bold;
+        }
+
+        /* Desain Amplop & Surat */
+        .container {
+            position: relative;
+            width: 100%;
+            max-width: 500px;
+            cursor: pointer;
+        }
+
+        .envelope {
+            background-color: #ff7675;
+            padding: 40px 20px;
+            border-radius: 15px;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+            transition: transform 0.3s;
+            border: 4px dashed #fff;
+        }
+
+        .envelope:hover {
+            transform: scale(1.03) rotate(-1deg);
+        }
+
+        .envelope-text {
+            color: white;
+            font-size: 1.5rem;
+            font-weight: bold;
+            text-shadow: 1px 1px 3px rgba(0,0,0,0.3);
+        }
+
+        .letter {
+            display: none;
+            background-color: #fff;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+            text-align: left;
+            border-left: 8px solid #0984e3;
+            animation: popUp 0.5s ease-out forwards;
+        }
+
+        /* Efek Muncul */
+        @keyframes popUp {
+            0% { transform: scale(0.8); opacity: 0; }
+            100% { transform: scale(1); opacity: 1; }
+        }
+
+        /* Isi Surat */
+        .letter h2 {
+            text-align: center;
+            color: #0984e3;
+            margin-top: 0;
+        }
+
+        .letter p {
+            font-size: 1.1rem;
+            line-height: 1.6;
+        }
+
+        .rules-list {
+            background-color: #dfe6e9;
+            padding: 15px 15px 15px 35px;
+            border-radius: 10px;
+            font-weight: bold;
+        }
+
+        .rules-list li {
+            margin-bottom: 10px;
+        }
+
+        /* Tombol Reset */
+        .btn {
+            display: none;
+            margin-top: 20px;
+            padding: 10px 20px;
+            background-color: #2ecc71;
+            color: white;
+            border: none;
+            border-radius: 25px;
+            font-size: 1rem;
+            font-weight: bold;
+            cursor: pointer;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        .btn:hover {
+            background-color: #27ae60;
+        }
+
+        /* Hiasan Teks Kaki */
+        footer {
+            margin-top: 40px;
+            font-size: 0.9rem;
+            opacity: 0.7;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Surat dari dika sangat baikkkk:></h1>
+    <div class="subtitle">buat konco wong 3 iki seng senengane lokno aku</div>
+
+    <div class="container">
+        <!-- Tampilan Amplop Belum Dibuka -->
+        <div class="envelope" id="envelope" onclick="openLetter()">
+            <div class="envelope-text">📩 pencet en rekk <br><small style="font-size: 1rem; font-weight: normal;">(ono hadiah e rek uapik hadiah e)</small></div>
+        </div>
+
+        <!-- Tampilan Isi Surat Setelah Diklik -->
+        <div class="letter" id="letter">
+
+            <h2>haiiii para babi babiiiii</h2>
+            <p>Dear konco konco pasukan babi ngepet nang alas mantup kuu</p>
+            <p>Selamat kejauhan, entah nang sby,malang,bandung,jogja,bulan,mars atau nang mekkah</p>
+            
+            <p>Sebelum kita sibuk ayo makan makan gacoan seng bendino e meta metu ikuu.sebut ae sang raja just freind</p>
+            <ul class="rules-list">
+                <li>❌ Dilarang ketolak rezeki dari allah dan yang terpilih ga boleh tolak pemerintah dari ketua</li>
+                <li>🤡 Kalau ada yang ketolak hadiah iki berarti akeh duso nang dika yang baik dan sabar luas samudera.</li>
+                <li>☕ terus selesai makan gacoan kita ngopi, yang sepeda omah e parek lamkot berarti seng bayari soalne parek dan juga ga adoh bensin e awet.</li>
+                <li>🎓 terus suatu saat ketemu lagi tak bayarin kabeh seng mok pengenin tapi ngeteni aku suskes sek terus dadi bos muda.</li>
+            </ul>
+
+            <p>Sukses terus kuliahnya ya gess! Jangan lupa sarapan, jangan kebanyak an just friend nanti jadi ga waras kayak sebelagh, bukan cuma modal cinta.</p>
+            <p style="text-align: right; font-weight: bold; margin-bottom: 0;">Salam hangat dari dika anak baik dan baik hatii ❤️</p>
+        </div>
+
+        <!-- Tombol Tutup Surat -->
+        <button class="btn" id="resetBtn" onclick="closeLetter()">Bungkus Suratnya Lagi</button>
+
+        <footer>Dibuat dengan sepakatan dari allahh ✨</footer>
+
+
+    <script>
+        function openLetter() {
+            document.getElementById('envelope').style.display = 'none';
+            document.getElementById('letter').style.display = 'block';
+
+            document.getElementById('resetBtn').style.display = 'block';
+        }
+
+        function closeLetter() {
+            document.getElementById('envelope').style.display = 'block';
+            document.getElementById('letter').style.display = 'none';
+            document.getElementById('resetBtn').style.display = 'none';
+        }
+    </script>
+</body>
+</html>
